@@ -19,6 +19,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [incident.io](https://incident.io/ai) - AI features within the incident.io platform for response automation.
 - [Kura](https://www.usekura.com/) - Agent that investigates and summarizes incidents from runbooks.
 - [Wild Moose](https://www.wildmoose.ai/) - Automated root-cause analysis agent for production incidents.
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## Platforms of Agents
 
