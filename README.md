@@ -46,6 +46,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [RunLore](https://github.com/Smana/runlore) (Open Source) - Agent that investigates Kubernetes incidents using GitOps-exact change diffs and records what it learns as PR-reviewed markdown in a Git knowledge base you own.
 - [Sherlocks.ai](https://www.sherlocks.ai/) - Agent that correlates observability signals to identify incident causes.
 - [SRE.ai](https://www.sre.ai/) - AI-assisted SRE platform for on-call automation and incident workflows.
+- [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) (Open Source) - Self-hosted MCP server that lets an AI agent read and manage a Zabbix installation: hosts, triggers, current and past problems, graphs and capacity forecasts.
 
 ### Archived 
 - [IncidentFox](https://github.com/incidentfox/incidentfox) (Open Source) - Agent for automating incident detection and response workflows.
