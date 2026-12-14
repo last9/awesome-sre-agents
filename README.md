@@ -47,6 +47,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [k8s-GPT](https://github.com/k8sGpt-ai/k8sgpt) (Open Source) - CLI tool that scans Kubernetes clusters and explains issues in plain language.
 - [KnoxOps](https://knoxops.app/?invite_token=GITHUB26) - Agent for automating operational runbooks and approval workflows.
 - [Komodor Klaudia AI](https://komodor.com/) - AI assistant embedded in Komodor for Kubernetes troubleshooting.
+- [LogBrew](https://logbrew.co/) - Error tracking with logs and traces that coding agents query through a hosted MCP server and a debug-production skill to investigate a production issue and propose a fix.
 - [Metoro](https://www.metoro.io/) - Agent that monitors microservices and surfaces performance regressions.
 - [Middleware OpsAI](https://middleware.io/product/ops-ai/) - AI layer within Middleware for correlating metrics, logs, and traces.
 - [Monoscope](https://github.com/monoscope-tech/monoscope) (Open Source) - OpenTelemetry-native observability platform whose agent investigates errors and deploys from logs, traces, and API payloads, posts the root cause to Slack, and opens a GitHub pull request with a fix.
