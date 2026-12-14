@@ -62,6 +62,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Statuser MCP](https://github.com/statuser-cloud/mcp) (Open Source) - Official MCP server that lets AI coding and SRE agents inspect server health, incident diagnostics, and AI root-cause summaries, manage maintenance windows, and publish status page updates on Statuser.cloud.
 - [UTU Engine](https://utu-engine.com/) - Free self-hosted AI incident investigation platform that uses application-scoped diagnostics and dependency context to identify likely root causes.
 - [Watchtower](https://watchtower.cerebrixos.com) - Scans Azure, AWS and Google Cloud accounts for security, cost and drift findings and opens fixes as pull requests for a person to merge.
+- [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) (Open Source) - Self-hosted MCP server that lets an AI agent read and manage a Zabbix installation: hosts, triggers, current and past problems, graphs and capacity forecasts.
 
 ### Archived 
 - [IncidentFox](https://github.com/incidentfox/incidentfox) (Open Source) - Agent for automating incident detection and response workflows.
