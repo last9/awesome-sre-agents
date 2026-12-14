@@ -32,6 +32,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 ## SRE Agents
 
 - [Agent SRE](https://agentsre.ai/) - Agent trained to perform SRE tasks such as deployments and runbook execution.
+- [Aiden for SRE](https://stackgen.com/solutions/sre) - StackGen agent that correlates metrics, logs, traces, and alerts from Grafana, Loki, Prometheus, and Jaeger to triage alerts, find root cause, and run remediation runbooks.
 - [Aient AI](https://aient.ai) - OpenTelemetry-native agent that groups logs, metrics, and traces into problems, investigates root cause, and opens a GitHub pull request with a fix.
 - [Akmatori](https://github.com/akmatori/akmatori) (Open Source) - Self-hosted agent that investigates alerts from Alertmanager, PagerDuty, Grafana, Datadog, and Zabbix through tools such as SSH and Kubernetes, and puts risky remediation actions behind human approval.
 - [Anyshift](https://anyshift.io/) - Agent that traces incidents to their root cause across a versioned resource graph of your infrastructure.
