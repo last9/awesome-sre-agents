@@ -38,6 +38,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [AlertOnDown](https://alertondown.com/) - Multi-ASN uptime monitoring platform with a 12-tool Streamable HTTP MCP server and SRE agent skills for automated incident triage, deploy verification, and SSL/domain audits.
 - [Anyshift](https://anyshift.io/) - Agent that traces incidents to their root cause across a versioned resource graph of your infrastructure.
 - [Aurora](https://github.com/Arvo-AI/aurora) (Open Source) - Self-hosted agent that investigates production incidents across AWS, Azure, GCP, and Kubernetes and returns a structured root-cause analysis.
+- [Beamfar](https://beamfar.com/mcp-server) - External website monitoring and incident triage platform with Ask Beam explanations and a hosted 16-tool read-only MCP server for Claude, Cursor, Codex, and Gemini CLI.
 - [Cleric](https://cleric.io/) - Agent that monitors infrastructure and answers questions about system state.
 - [Corelayer](https://www.corelayer.com/) - Agent that root-causes production incidents in complex, regulated environments.
 - [Flinel](https://hoytics.com) - Hoytics agent that answers questions about Google Cloud projects, applies approved changes and verifies the results.
