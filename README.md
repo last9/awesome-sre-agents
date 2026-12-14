@@ -37,6 +37,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Anyshift](https://anyshift.io/) - Agent that traces incidents to their root cause across a versioned resource graph of your infrastructure.
 - [Aurora](https://github.com/Arvo-AI/aurora) (Open Source) - Self-hosted agent that investigates production incidents across AWS, Azure, GCP, and Kubernetes and returns a structured root-cause analysis.
 - [Cleric](https://cleric.io/) - Agent that monitors infrastructure and answers questions about system state.
+- [Corelayer](https://www.corelayer.com/) - Agent that root-causes production incidents in complex, regulated environments.
 - [Flinel](https://hoytics.com) - Hoytics agent that answers questions about Google Cloud projects, applies approved changes and verifies the results.
 - [Flowhawk](https://flowhawk.dev/) - On-call agent on OpenTelemetry data that investigates incidents per business flow, names the likely deploy or change, and proposes fixes a person approves.
 - [heliograph](https://github.com/dbhq-uk/heliograph) (Open Source) - CLI and agent skill for debugging hosts you have no access to, sending diagnostic steps and receiving timestamped logs over a git transport repo, run by an on-site operator or an unattended runner.
