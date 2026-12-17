@@ -33,6 +33,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 
 - [/call-me](https://callmemcp.com) - Phone app and remote MCP server that lets an on-call or incident agent ring the human, read a question aloud and take a spoken go/no-go answer back as text.
 - [Agent SRE](https://agentsre.ai/) - Agent trained to perform SRE tasks such as deployments and runbook execution.
+- AIST (Open Source) - Self-hosted on-call ops agent that lives in the terminal; API keys, quotas and command audit stay on your own server, and every command needs human confirmation before it runs.
 - [Aiden for SRE](https://stackgen.com/solutions/sre) - StackGen agent that correlates metrics, logs, traces, and alerts from Grafana, Loki, Prometheus, and Jaeger to triage alerts, find root cause, and run remediation runbooks.
 - [Aient AI](https://aient.ai) - OpenTelemetry-native agent that groups logs, metrics, and traces into problems, investigates root cause, and opens a GitHub pull request with a fix.
 - [Akmatori](https://github.com/akmatori/akmatori) (Open Source) - Self-hosted agent that investigates alerts from Alertmanager, PagerDuty, Grafana, Datadog, and Zabbix through tools such as SSH and Kubernetes, and puts risky remediation actions behind human approval.
