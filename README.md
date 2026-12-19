@@ -63,6 +63,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [RunLore](https://github.com/Smana/runlore) (Open Source) - Agent that investigates Kubernetes incidents using GitOps-exact change diffs and records what it learns as PR-reviewed markdown in a Git knowledge base you own.
 - [Safeship](https://safeship.app/mcp) - API monitoring your coding agent operates over MCP: it creates checks, validates the JSON an endpoint returns rather than only its status code, and pulls incident reports carrying the payload that actually failed.
 - [Sherlocks.ai](https://www.sherlocks.ai/) - Agent that correlates observability signals to identify incident causes.
+- [Sniffdog](https://github.com/sniffdog-dev/SniffDog) (Open Source) - Agent and Claude Code plugin that investigates Kubernetes incidents read-only and tests a proposed fix on a copy of the Deployment beside an unchanged copy on the same traffic before the original changes.
 - [Squasher](https://squasher.ai) - AI-native observability platform that groups errors, logs, and OpenTelemetry traces into issues, investigates root cause with cited evidence, and verifies fixes after deploy.
 - [SRE.ai](https://www.sre.ai/) - AI-assisted SRE platform for on-call automation and incident workflows.
 - [Statuser MCP](https://github.com/statuser-cloud/mcp) (Open Source) - Official MCP server that lets AI coding and SRE agents inspect server health, incident diagnostics, and AI root-cause summaries, manage maintenance windows, and publish status page updates on Statuser.cloud.
