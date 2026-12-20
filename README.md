@@ -17,6 +17,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 ## Incident Response Agents
 
 - [Beeps](https://www.beeps.co/) - On-call alert management agent that routes and triages incidents.
+- [HauntOps](https://github.com/codzz/HauntOps) (Open Source) - Self-hosted incident investigator that maps stack traces to the commits that changed the code, runs the repository's own tests at the suspect commit and its parent, and ranks root-cause hypotheses with the evidence behind each.
 - [incident.io](https://incident.io/ai) - AI features within the incident.io platform for response automation.
 - [Kura](https://www.usekura.com/) - Agent that investigates and summarizes incidents from runbooks.
 - [PrismaLens](https://github.com/prismalens/prismalens) (Open Source) - Incident investigator that runs locally and hands an alert to your own coding agent to read a snapshot of the service's code and write a ranked, evidence-backed report.
