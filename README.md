@@ -20,6 +20,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [incident.io](https://incident.io/ai) - AI features within the incident.io platform for response automation.
 - [Kura](https://www.usekura.com/) - Agent that investigates and summarizes incidents from runbooks.
 - [PrismaLens](https://github.com/prismalens/prismalens) (Open Source) - Incident investigator that runs locally and hands an alert to your own coding agent to read a snapshot of the service's code and write a ranked, evidence-backed report.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [Rootly AI SRE](https://rootly.com/ai-sre) - Agent that investigates alerts and incidents by correlating telemetry, code changes, and past incidents to identify the likely root cause with supporting evidence.
 - [Wild Moose](https://www.wildmoose.ai/) - Automated root-cause analysis agent for production incidents.
 
