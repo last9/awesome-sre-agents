@@ -57,6 +57,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [NudgeBee](https://github.com/nudgebee/nudgebee) - Self-hosted agent that root-causes incidents across AWS, Azure, GCP, and Kubernetes, surfaces cost and rightsizing waste, and executes approval-gated remediation runbooks.
 - [Open SRE Agent](https://github.com/Tracer-Cloud/open-sre-agent) (Open Source) - Open source agent for automating SRE workflows on cloud infrastructure.
 - [OpenSRE.in](https://opensre.in) (Open Source) - Self-hosted agent that investigates production incidents from a web console, Slack, or Microsoft Teams and recalls similar past investigations from memory stored in Neo4j.
+- [oxid](https://github.com/ops0-ai/oxid) (Open Source) - Infrastructure-as-code engine that lets SRE and coding agents apply Terraform and OpenTofu configs in parallel with per-resource locks and a run history of who applied what.
 - [Parity](https://www.tryparity.com/) - Agent that detects and explains production regressions after deploys.
 - [Polylane](https://polylane.com/) - Agent that detects production issues, finds the root cause from existing telemetry, and opens a pull request with the fix.
 - [Resolve AI](https://resolve.ai) - Agent that investigates alerts and generates incident summaries automatically.
