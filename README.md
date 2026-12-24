@@ -46,6 +46,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Flowhawk](https://flowhawk.dev/) - On-call agent on OpenTelemetry data that investigates incidents per business flow, names the likely deploy or change, and proposes fixes a person approves.
 - [heliograph](https://github.com/dbhq-uk/heliograph) (Open Source) - CLI and agent skill for debugging hosts you have no access to, sending diagnostic steps and receiving timestamped logs over a git transport repo, run by an on-site operator or an unattended runner.
 - [Holmes GPT](https://github.com/HolmesGPT/holmesgpt) - Agent that diagnoses Kubernetes and cloud alerts using root-cause analysis.
+- [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) (Open Source) - Agent Skill and zero-dependency Go CLI that lets coding and DevOps agents set up Jenkins CI/CD pipelines, track build stage transitions, diagnose failures, and verify artifacts.
 - [k8s-GPT](https://github.com/k8sGpt-ai/k8sgpt) (Open Source) - CLI tool that scans Kubernetes clusters and explains issues in plain language.
 - [KnoxOps](https://knoxops.app/?invite_token=GITHUB26) - Agent for automating operational runbooks and approval workflows.
 - [Komodor Klaudia AI](https://komodor.com/) - AI assistant embedded in Komodor for Kubernetes troubleshooting.
