@@ -42,6 +42,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Beamfar](https://beamfar.com/mcp-server) - External website monitoring and incident triage platform with Ask Beam explanations and a hosted 16-tool read-only MCP server for Claude, Cursor, Codex, and Gemini CLI.
 - [Cleric](https://cleric.io/) - Agent that monitors infrastructure and answers questions about system state.
 - [Corelayer](https://www.corelayer.com/) - Agent that root-causes production incidents in complex, regulated environments.
+- [Depot MCP server](https://depot.dev/docs/mcp) - Hosted MCP server that lets agents diagnose failed container builds and CI runs on Depot, read the logs behind a failure, and retry failed jobs.
 - [Flinel](https://hoytics.com) - Hoytics agent that answers questions about Google Cloud projects, applies approved changes and verifies the results.
 - [Flowhawk](https://flowhawk.dev/) - On-call agent on OpenTelemetry data that investigates incidents per business flow, names the likely deploy or change, and proposes fixes a person approves.
 - [heliograph](https://github.com/dbhq-uk/heliograph) (Open Source) - CLI and agent skill for debugging hosts you have no access to, sending diagnostic steps and receiving timestamped logs over a git transport repo, run by an on-site operator or an unattended runner.
