@@ -66,6 +66,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Squasher](https://squasher.ai) - AI-native observability platform that groups errors, logs, and OpenTelemetry traces into issues, investigates root cause with cited evidence, and verifies fixes after deploy.
 - [SRE.ai](https://www.sre.ai/) - AI-assisted SRE platform for on-call automation and incident workflows.
 - [Statuser MCP](https://github.com/statuser-cloud/mcp) (Open Source) - Official MCP server that lets AI coding and SRE agents inspect server health, incident diagnostics, and AI root-cause summaries, manage maintenance windows, and publish status page updates on Statuser.cloud.
+- [Upwatchly MCP](https://upwatchly.com/mcp/) - Lets an SRE agent check response times, inspect incidents and manage uptime monitors over Streamable HTTP.
 - [UTU Engine](https://utu-engine.com/) - Free self-hosted AI incident investigation platform that uses application-scoped diagnostics and dependency context to identify likely root causes.
 - [Watchtower](https://watchtower.cerebrixos.com) - Scans Azure, AWS and Google Cloud accounts for security, cost and drift findings and opens fixes as pull requests for a person to merge.
 - [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) (Open Source) - Self-hosted MCP server that lets an AI agent read and manage a Zabbix installation: hosts, triggers, current and past problems, graphs and capacity forecasts.
