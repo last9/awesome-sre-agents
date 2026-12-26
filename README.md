@@ -61,6 +61,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Polylane](https://polylane.com/) - Agent that detects production issues, finds the root cause from existing telemetry, and opens a pull request with the fix.
 - [Resolve AI](https://resolve.ai) - Agent that investigates alerts and generates incident summaries automatically.
 - [RunLore](https://github.com/Smana/runlore) (Open Source) - Agent that investigates Kubernetes incidents using GitOps-exact change diffs and records what it learns as PR-reviewed markdown in a Git knowledge base you own.
+- [SafeCLI](https://safecli.org/docs/agents) - MCP server that gives a release agent a timestamped check of public DNS, website entry and published sign-in links, with the next step for the site owner to verify.
 - [Safeship](https://safeship.app/mcp) - API monitoring your coding agent operates over MCP: it creates checks, validates the JSON an endpoint returns rather than only its status code, and pulls incident reports carrying the payload that actually failed.
 - [Sherlocks.ai](https://www.sherlocks.ai/) - Agent that correlates observability signals to identify incident causes.
 - [Squasher](https://squasher.ai) - AI-native observability platform that groups errors, logs, and OpenTelemetry traces into issues, investigates root cause with cited evidence, and verifies fixes after deploy.
