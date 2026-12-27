@@ -11,6 +11,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 
 ## Agent Benchmarks
 
+- [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) (Open Source) - Zero-dependency Node.js v24 benchmark and observability harness that deterministically reproduces 5 silent production AI agent failure modes across 200 seeded runs with OpenTelemetry OTLP and Sentry `gen_ai.*` tracing plus 5 drop-in runtime guards.
 - [ORCA-bench](https://github.com/ORCA-bench/ORCA-bench) (Open Source) - Benchmark that replays 755 incidents in the OpenTelemetry demo shop and scores agents on finding every root cause ([results for 11 models](https://polylane.com/benchmarks/orca-bench/)).
 - [SRE Bench](https://sreben.ch/) - Benchmark suite for evaluating SRE agents on real-world tasks.
 
