@@ -16,6 +16,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 
 ## Incident Response Agents
 
+- [AI Reliability Copilot](https://github.com/YanpengQi7/ai-reliability-copilot) (Open Source) - Read-only agent that investigates production alerts using Prometheus metrics and Loki logs and returns ranked causes with cited evidence through a web app or CLI, with an MCP server for read-only access to the same metrics and logs.
 - [Beeps](https://www.beeps.co/) - On-call alert management agent that routes and triages incidents.
 - [incident.io](https://incident.io/ai) - AI features within the incident.io platform for response automation.
 - [Kura](https://www.usekura.com/) - Agent that investigates and summarizes incidents from runbooks.
