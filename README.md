@@ -46,6 +46,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [Flowhawk](https://flowhawk.dev/) - On-call agent on OpenTelemetry data that investigates incidents per business flow, names the likely deploy or change, and proposes fixes a person approves.
 - [heliograph](https://github.com/dbhq-uk/heliograph) (Open Source) - CLI and agent skill for debugging hosts you have no access to, sending diagnostic steps and receiving timestamped logs over a git transport repo, run by an on-site operator or an unattended runner.
 - [Holmes GPT](https://github.com/HolmesGPT/holmesgpt) - Agent that diagnoses Kubernetes and cloud alerts using root-cause analysis.
+- [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) (Open Source) - Zero-dependency Python 3 stdlib MCP server and SRE outage-cutover toolkit for 2026-12-31 Perspective API sunset migration, featuring idempotent DLQ cursor-checkpoint replay, shadow-canary parity sign-off, and air-gapped CycloneDX/SPDX SBOM & SLSA v1.0 verification.
 - [k8s-GPT](https://github.com/k8sGpt-ai/k8sgpt) (Open Source) - CLI tool that scans Kubernetes clusters and explains issues in plain language.
 - [KnoxOps](https://knoxops.app/?invite_token=GITHUB26) - Agent for automating operational runbooks and approval workflows.
 - [Komodor Klaudia AI](https://komodor.com/) - AI assistant embedded in Komodor for Kubernetes troubleshooting.
