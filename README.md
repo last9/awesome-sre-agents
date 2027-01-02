@@ -47,6 +47,7 @@ AI agents that automate site reliability engineering and DevOps operations.
 - [heliograph](https://github.com/dbhq-uk/heliograph) (Open Source) - CLI and agent skill for debugging hosts you have no access to, sending diagnostic steps and receiving timestamped logs over a git transport repo, run by an on-site operator or an unattended runner.
 - [Holmes GPT](https://github.com/HolmesGPT/holmesgpt) - Agent that diagnoses Kubernetes and cloud alerts using root-cause analysis.
 - [k8s-GPT](https://github.com/k8sGpt-ai/k8sgpt) (Open Source) - CLI tool that scans Kubernetes clusters and explains issues in plain language.
+- [Kibana Log Investigation MCP](https://github.com/Havesomecode/kibana-mcp-server) (Open Source) - MCP server that lets an incident agent read Kibana logs from explicitly chosen indexes without writing to Kibana or Elasticsearch.
 - [KnoxOps](https://knoxops.app/?invite_token=GITHUB26) - Agent for automating operational runbooks and approval workflows.
 - [Komodor Klaudia AI](https://komodor.com/) - AI assistant embedded in Komodor for Kubernetes troubleshooting.
 - [LogBrew](https://logbrew.co/) - Error tracking with logs and traces that coding agents query through a hosted MCP server and a debug-production skill to investigate a production issue and propose a fix.
